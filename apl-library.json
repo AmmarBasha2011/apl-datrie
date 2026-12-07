@@ -1,0 +1,20 @@
+{
+  "name": "datrie",
+  "package": "datrie",
+  "version": "1.0.0",
+  "title": "مكتبة datrie — مكتبة datrie للغة APL للغة APL",
+  "description": "مكتبة datrie للغة APL. كلمات عربية للغة APL تلف حزمة datrie.",
+  "entry": "datrie_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datrie"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datrie"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datrie"
+}
