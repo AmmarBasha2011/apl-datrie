@@ -3,7 +3,7 @@
  "package": "datrie",
  "version": "1.0.0",
  "title": "مكتبة datrie للغة APL",
- "description": "مكتبة datrie للغة APL. كلمات عربية للغة APL تلف حزمة datrie.",
+ "description": "شجرة بادئات سريعة للنصوص بأسماء عربية: الإدراج والحذف والقراءة.",
  "entry": "datrie_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
